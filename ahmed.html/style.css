@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(34, 34, 47);
+}
+
+span{
+    color: rgb(104, 81, 255);
+}
+
+h1{
+    color: rgb(211, 211, 211);
+    font-family: sans-serif;
+    text-align: center;
+    font-weight: 800px;
+    font-size: 45px;
+}
+
+img{
+    border-radius: 15px;
+    transition: transform 0.5s;
+}
+
+.gallery{
+    /* max-width: 1200px; */
+    height: 600px;
+    /* margin: 0 auto; */
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(14, 50px);
+    gap: 15px;
+    margin: 50px 250px 50px 250px;
+}
+
+#img1{
+    background-image: url(img\ 3.jpeg);
+    background-size: cover;
+    background-position: center center;
+    grid-area: 4 / 1 / 7 / 5;
+}
+
+#img2{
+    background-image: url(img\ 6.jpeg);
+    background-size: cover;
+    background-position: center center;
+    grid-area: 7 / 10 / 13 / 14}
+    #img3{
+    background-image: url(img\ 9.jpeg);
+    background-size: cover;
+    background-position: center center;
+    grid-area: 10 / 3 / 14 / 7;
+}
+
+#img4{
+    background-image: url(img\ 4.jpeg);
+    background-size: cover;
+    background-position: center center;
+    grid-area: 5 / 10 / 7 / 14;
+}
+
+#img5{
+    background-image: url(img\ 5.jpeg);
+    background-size: cover;
+    background-position: center center;
+    grid-area: 5 / 5 / 10 / 10;
+}
+
+#img6{
+    background-image: url(img\ 7.jpeg);
+    background-size: cover;
+    background-position: center center;
+    grid-area: 7 / 1 / 10 / 5;
+    
+}
+
+#img7{
+    background-image: url(img\ 2.jpeg);
+    background-size: cover;
+    background-position: center center;
+    grid-area: 1 / 8 / 5 / 12;
+}
+#img8{
+  background-image: url(img\ 1.jpeg);
+  background-size: cover;
+  background-position: center center;
+  grid-area: 2 / 5 / 5 / 8;
+}
+#img9{
+  background-image: url(img\ 8.jpeg);
+  background-size: cover;
+  background-position: center center;
+  grid-area: 10 / 7 / 14 / 10;
+}
+.images:hover{
+    transform: scale(1.05);
+}
